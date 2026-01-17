@@ -1,0 +1,4 @@
+node_modules/
+payment.db
+dist/
+.env

@@ -1,0 +1,43 @@
+### TEST ROOT
+GET http://localhost:3000/
+
+###
+
+### CREATE PAYMENT
+POST http://localhost:3000/payment
+Content-Type: application/json
+
+{
+"Date": 20260117,
+"Amount": 1500,
+"Method": "Cash",
+"Status": "Paid"
+}
+
+###
+
+### GET ALL PAYMENTS
+GET http://localhost:3000/payment
+
+###
+
+### GET PAYMENT BY ID
+GET http://localhost:3000/payment/1
+
+###
+
+### UPDATE PAYMENT
+PUT http://localhost:3000/payment/1
+Content-Type: application/json
+
+{
+"Date": 20260118,
+"Amount": 2000,
+"Method": "PromptPay",
+"Status": "Paid"
+}
+
+###
+
+### DELETE PAYMENT
+DELETE http://localhost:3000/payment/1
